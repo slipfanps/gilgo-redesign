@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="author" content="slipfanps"><meta name="robots" content="noindex,nosnippet,noarchive"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; base-uri 'none'; object-src 'none'">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Анимации · Gilgo</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="squad.css"><script defer src="squad.js"></script><script defer src="motion.js"></script>
+<body class="motion">
+<main class="wrap">
+<div class="top"><a href="index.html" class="brand">Gilgo<small>by Ouks</small></a><a href="index.html">На главную</a></div>
+<h1>Анимации интерфейса</h1>
+<div class="tabs"><button aria-pressed="true">Разбор матча</button><button aria-pressed="false">Выбор легенды</button><button aria-pressed="false">Новый ранг</button></div>
+<section id="scan">
+<div class="screen">
+<img src="assets/steam-ss03.jpg" alt="Три игрока в здании на карте Apex Legends">
+<div class="feed"><img src="assets/classes/Recon.svg" alt=""> CRYPTO　 /　 ДРОН</div>
+<div class="battery"></div>
+<div class="reticle"></div>
+<div class="sweep"></div><div class="pulse"></div>
+<button class="pin" style="left:42%;top:55%" aria-label="Метка 1">1</button>
+<button class="pin" style="left:54%;top:43%" aria-label="Метка 2">2</button>
+<button class="pin" style="left:76%;top:54%" aria-label="Метка 3">3</button>
+<div class="readout">МЕТКИ　<b>03</b></div>
+</div>
+<div class="foot"><div><h2>Метки на записи</h2><p id="hint" role="status">У каждой метки есть комментарий к позиции игрока.</p></div><button class="btn" id="run">Сканировать</button></div>
+</section>
+<section id="squad" hidden>
+<div class="screen lineup">
+<div class="ribbons"><div></div><div></div><div></div></div>
+<div class="agent"></div>
+<div class="identity"><small>Отряд　 /　 01</small><strong>Crypto</strong><span><img src="assets/classes/Recon.svg" alt="">Разведка</span></div>
+<div class="team"></div>
+<div class="wipe"></div>
+</div>
+<div class="foot"><div><h2>Состав отряда</h2><p>Выбери портрет в отряде, чтобы сменить легенду.</p></div><button class="btn outline" id="again">Повторить</button><a class="btn" id="pick" href="index.html?legend=Crypto">На главную с легендой</a></div>
+</section>
+<section id="promotion" hidden>
+<div class="screen rankScene">
+<div class="rankStripes"><i></i><i></i><i></i></div>
+<div class="orbit"></div><div class="orbit ticks"></div>
+<div class="rankArt"><img src="assets/ranks/diamond4.png" alt=""></div>
+<div class="rankTitle"><small>Новый ранг</small><h2 aria-live="polite">Алмаз IV</h2></div>
+<div class="rankProgress"><b>Платина I</b><div><i></i></div><b>Алмаз IV</b></div>
+</div>
+<div class="foot"><div><h2>Повышение ранга</h2><p>Пример уведомления для личного кабинета</p></div><button class="btn outline" id="replay">Повторить</button><button class="btn" id="nextRank">Следующий ранг</button></div>
+</section><p class="note">Демо · Метки расставлены вручную. Неофициальный фан-проект. Не связан с Electronic Arts и Respawn Entertainment. Apex Legends — товарный знак Electronic Arts Inc.</p>
+<div class="design-credit"><a href="https://github.com/slipfanps/gilgo-redesign" target="_blank" rel="noopener" aria-label="Designed by slipfanps — GitHub">Designed by <b>slipfanps</b><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div></main></body></html>
